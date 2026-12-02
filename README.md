@@ -41,7 +41,7 @@ Once you've added the community app store:
 1. Find "Haven" in the HAVEN Kit Store section
 2. Click "Install"
 3. Wait for the installation to complete
-4. Access the Haven configuration interface at `http://umbrel.local:8080` (or your Umbrel IP address)
+4. Access the Haven configuration interface at `http://umbrel.local:8083` (or your Umbrel IP address)
 
 ## What's Included
 
